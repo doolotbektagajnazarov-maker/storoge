@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="f-block">
+      <h1>Checkout</h1>
+      <h3>€ 300,00</h3>
+      <div class="block-head">
+        <h4>Saved Cards</h4>
+        <button class="addBtn">
+          <span>+</span> Add
+          New
+        </button>
+      </div>
+      <div class="cards">
+      </div>
+    </div>
+    <div class="s-block">
+      <h1>Add new card</h1>
+      <div class="form">
+        <h3>Enter details</h3>
+        <label>
+          Name
+          <input class="name" type="text" />
+        </label>
+        <label>
+          Card number
+          <input class="number" type="text" />
+          <span class="type">
+            <img
+              src="./images/logo.visa.png"
+              alt="card type"
+              class="typesImg visa"
+            />
+          </span>
+        </label>
+        <label>
+          Expiry date
+          <input class="date" type="month"/>
+          <input class="dateRes" type="text" />
+        </label>
+
+        <label>
+          Cvv
+          <input class="cvv" type="text" />
+          <span
+            ><svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g clip-path="url(#clip0_1_82)">
+                <path
+                  d="M7.99998 14.6666C11.6819 14.6666 14.6666 11.6819 14.6666 7.99998C14.6666 4.31808 11.6819 1.33331 7.99998 1.33331C4.31808 1.33331 1.33331 4.31808 1.33331 7.99998C1.33331 11.6819 4.31808 14.6666 7.99998 14.6666Z"
+                  stroke="black"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M6.06 5.99998C6.21673 5.55443 6.5261 5.17872 6.9333 4.9394C7.3405 4.70009 7.81926 4.61261 8.28478 4.69246C8.7503 4.77231 9.17254 5.01433 9.47672 5.37567C9.78089 5.737 9.94737 6.19433 9.94666 6.66665C9.94666 7.99998 7.94666 8.66665 7.94666 8.66665"
+                  stroke="black"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8 11.3333H8.00667"
+                  stroke="black"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </g>
+              <defs>
+                <clipPath id="clip0_1_82">
+                  <rect width="16" height="16" fill="white" />
+                </clipPath>
+              </defs>
+            </svg>
+          </span>
+        </label>
+      </div>
+      <div class="btns">
+        <button class="create">Create</button>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
